@@ -1,0 +1,5 @@
+.venv/
+data/
+.ipynb_checkpoints/
+*.html
+INTERVIEW_NOTES.md
